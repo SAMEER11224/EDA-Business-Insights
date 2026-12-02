@@ -6,6 +6,12 @@ An interactive Business Intelligence dashboard designed to analyze retail sales,
 
 The project combines Exploratory Data Analysis (EDA) with an interactive dashboard featuring a premium Black & Gold interface.
 
+## 🚀 Live Dashboard
+
+Explore the interactive Superstore Analytics Dashboard.
+
+[View Live Dashboard](https://sameer-eda-business-insights.streamlit.app/)
+
 ## Project Objectives
 
 - Analyze overall sales and profitability.
@@ -91,13 +97,6 @@ python -m streamlit run dashboard.py
 ```
 
 Open the dashboard using the local URL displayed in the terminal.
-
-## Future Improvements
-
-- Sales forecasting using Machine Learning.
-- Advanced customer segmentation.
-- Automated business recommendations.
-- Cloud deployment.
 
 ## Author
 
